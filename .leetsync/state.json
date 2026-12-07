@@ -1,18 +1,42 @@
 {
   "v": 1,
-  "updatedAt": 1796664963002,
+  "updatedAt": 1796665203960,
   "devices": {
     "48ff25fe-05f1-424f-b194-0e3f0c69e978": {
-      "lastSeen": 1796664961154
+      "lastSeen": 1796665203464
     }
   },
-  "problems": {},
-  "achievements": {},
+  "problems": {
+    "1768": {
+      "attempts": 1,
+      "bestMemory": "56 MB (Beats 27%)",
+      "bestRuntime": "46 ms (Beats 68%)",
+      "date": "2026-12-07",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-07",
+      "folderName": "1768-Merge-Strings-Alternately",
+      "language": "JavaScript",
+      "number": 1768,
+      "slug": "merge-strings-alternately",
+      "solutionCount": 1,
+      "tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "title": "Merge Strings Alternately",
+      "at": 1796665203464
+    }
+  },
+  "achievements": {
+    "first_blood": 1796664983211
+  },
   "sheets": {},
-  "days": [],
+  "days": [
+    "2026-12-07"
+  ],
   "bests": {
-    "longestStreak": 0,
-    "pushes": 0
+    "longestStreak": 1,
+    "pushes": 1
   },
   "identity": {
     "installId": "79f35d7a-d6ba-45cc-81bf-6d7809ea7d99",
