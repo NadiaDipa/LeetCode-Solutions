@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796666403962,
+  "updatedAt": 1796666704345,
   "devices": {
     "48ff25fe-05f1-424f-b194-0e3f0c69e978": {
-      "lastSeen": 1796666403442
+      "lastSeen": 1796666703467
     }
   },
   "problems": {
@@ -24,11 +24,12 @@
         "String"
       ],
       "title": "Merge Strings Alternately",
-      "at": 1796666403442
+      "at": 1796666703467
     }
   },
   "achievements": {
-    "first_blood": 1796664983211
+    "first_blood": 1796664983211,
+    "night_owl": 1796666405458
   },
   "sheets": {},
   "days": [
